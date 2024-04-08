@@ -16,8 +16,8 @@ Pour s'entrainer à https://www.epfl.ch/education/education-and-science-outreach
 
 ## 3. Logique (5)
 ## 4. Ensembles (4)
-https://www.geogebra.org/m/fZWFEaFV
-https://www.bibmath.net/ressources/index.php?action=affiche&quoi=bde/logique/ensemble&type=fexo
+* https://www.geogebra.org/m/fZWFEaFV
+* https://www.bibmath.net/ressources/index.php?action=affiche&quoi=bde/logique/ensemble&type=fexo
 
 ## 5. Suites (1)
 ## 6. Problèmes (6)
